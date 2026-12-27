@@ -1,0 +1,55 @@
+.todoList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.todoList li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 16px;
+  background: #1d1928;
+  border: 1px solid #392c50;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.todoList li:hover {
+  border-color: #a56be8;
+  transform: translateX(4px);
+}
+
+.todoList input {
+  width: 18px;
+  height: 18px;
+  accent-color: #b57aff;
+  cursor: pointer;
+}
+
+.todoList p {
+  flex: 1;
+  overflow-wrap: anywhere;
+  color: #eee6fa;
+}
+
+.todoList li.completed p {
+  color: #81758e;
+  text-decoration: line-through;
+}
+
+.todoList button {
+  padding: 8px 13px;
+  border: 1px solid #713c63;
+  border-radius: 8px;
+  background: #392033;
+  color: #ff9acb;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.todoList button:hover {
+  background: #71304f;
+  color: white;
+}

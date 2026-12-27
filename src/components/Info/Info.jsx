@@ -1,6 +1,7 @@
+import "./Info.css";
 export const Info = ({ total, completed }) => (
-  <div>
-    <p>Всього завдань: {total}</p>
-    <p>Виконанно: {completed} </p>
+  <div className="info">
+    <p>Всього завдань: <span>{total}</span></p>
+    <p>Виконано: <span>{completed}</span></p>
   </div>
 );

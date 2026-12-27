@@ -1,13 +1,21 @@
-export const ToDoList = ({ todo }) => (
-  <>
-    <ul>
-      {todo.map(({ id, text, completed }) => (
-        <li key={id}>
-          <input type="checkbox" checked={completed} />
-          <p>{text}</p>
-          <button>Delete</button>
-        </li>
-      ))}
-    </ul>
-  </>
+import "./ToDoList.css";
+
+export const ToDoList = ({ todo, deleteToDo, toggleToDo }) => (
+  <ul className="todoList">
+    {todo.map(({ id, text, completed }) => (
+      <li key={id} className={completed ? "completed" : ""}>
+        <input
+          type="checkbox"
+          checked={completed}
+          onChange={() => toggleToDo(id)}
+        />
+
+        <p>{text}</p>
+
+        <button onClick={() => deleteToDo(id)}>
+          Delete
+        </button>
+      </li>
+    ))}
+  </ul>
 );

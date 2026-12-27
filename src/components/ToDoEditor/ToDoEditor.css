@@ -1,0 +1,40 @@
+.todoEditor {
+  margin-bottom: 25px;
+}
+
+.todoEditor form {
+  display: flex;
+  gap: 10px;
+}
+
+.todoEditor input {
+  flex: 1;
+  padding: 14px;
+  background: #211c2c;
+  border: 1px solid #49365f;
+  border-radius: 10px;
+  color: white;
+  outline: none;
+  font-size: 15px;
+}
+
+.todoEditor input:focus {
+  border-color: #b57aff;
+  box-shadow: 0 0 10px #a855f733;
+}
+
+.todoEditor button {
+  padding: 14px 22px;
+  border: none;
+  border-radius: 10px;
+  background: #a56be8;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.todoEditor button:hover {
+  background: #bd91ff;
+  transform: translateY(-2px);
+}

@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #100e16;
+  color: #f5f0ff;
+  font-family: Arial, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+}
+.app {
+  width: 100%;
+  max-width: 650px;
+  padding: 30px;
+  background: #171320;
+  border: 1px solid #392c50;
+  border-radius: 20px;
+  box-shadow: 0 15px 50px #00000055;
+  align-self: flex-start;
+}
